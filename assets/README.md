@@ -1,6 +1,6 @@
 # Procedural Digital Asset Kit
 
-This demo intentionally builds the visible environment at runtime so reviewers can inspect the asset architecture directly in GDScript. The scene uses procedural mesh primitives, authored material rules, sensor beacons, clearance zones, and an external review rubric to demonstrate both game-development execution and asset-evaluation judgment.
+The visible environment is built at runtime, so the asset architecture can be read directly in GDScript. The scene uses procedural mesh primitives, authored material rules, sensor beacons, clearance zones, and an external review rubric.
 
 The important asset-facing systems live in:
 
