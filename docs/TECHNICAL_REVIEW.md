@@ -1,6 +1,6 @@
 # Technical Review Guide
 
-This project is designed as a compact but serious Godot review artifact. It demonstrates both visible game craft and the engineering systems needed to judge behavior quality.
+Notes for reading, checking, and extending the simulation.
 
 ## Review Checklist
 
@@ -31,7 +31,7 @@ Assets are evaluated against a rubric:
 - Telemetry value.
 - Render budget awareness.
 
-The goal is not just to show objects in a scene. The goal is to show assets that are inspectable, navigable, and useful to simulation behavior.
+Assets are meant to be inspectable, navigable, and useful to simulation behavior, not only visible.
 
 ## Engineering Extension Points
 
@@ -40,7 +40,3 @@ The goal is not just to show objects in a scene. The goal is to show assets that
 - Emit telemetry snapshots to JSON for offline review.
 - Add deterministic scenario seeds for regression testing.
 - Add camera bookmarks for before/after asset refinement comparisons.
-
-## Reviewer Summary
-
-This is a project about judgment: scene composition, AI readability, runtime tooling, and asset-quality evaluation are built together instead of treated as separate concerns.
